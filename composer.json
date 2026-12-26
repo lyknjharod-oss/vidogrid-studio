@@ -1,0 +1,24 @@
+{
+  "name": "lyknjharod-oss/vidogrid-studio",
+  "description": "Shot-duration clamping, 6-ratio viewport geometry, and upfront credit reservation with failed-run refund math for AI video pipelines.",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://vidogridai.video/",
+  "support": {
+    "docs": "https://vidogridai.video/models"
+  },
+  "authors": [
+    {
+      "name": "Lyknj Harod",
+      "homepage": "https://vidogridai.video/"
+    }
+  ],
+  "require": {
+    "php": ">=8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "VidogridStudio\\": "src/"
+    }
+  }
+}

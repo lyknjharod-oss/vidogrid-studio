@@ -1,0 +1,12 @@
+[package]
+name = "vidogrid_studio"
+version = "0.1.0"
+edition = "2021"
+description = "Shot-duration clamping, 6-ratio viewport geometry, and upfront credit reservation with failed-run refund math for AI video pipelines."
+license = "MIT"
+homepage = "https://vidogridai.video/"
+documentation = "https://vidogridai.video/models"
+repository = "https://github.com/lyknjharod-oss/vidogrid-studio"
+readme = "README.md"
+
+[dependencies]
